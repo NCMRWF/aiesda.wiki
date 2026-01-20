@@ -9,3 +9,9 @@ Create a Feature Branch.
 Ensure all new models are registered in aidadic.py with a full Multi-Factor Passport.
 
 Submit a Pull Request.
+
+[Next](https://github.com/NCMRWF/aiesda/wiki/Contribution-Guide)
+
+[Back](https://github.com/NCMRWF/aiesda/wiki/Architecture)
+
+[Home](https://github.com/NCMRWF/aiesda/wiki/Home)
