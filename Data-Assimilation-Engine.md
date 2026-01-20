@@ -4,7 +4,7 @@
 | :--- | :---: | ---: |
 ---
 
-# JEDI Interface
+## Data Assimilation Engine (JEDI Interface)
 
 How to use [dalib.py](https://github.com/NCMRWF/aiesda/blob/main/pylib/dalib.py) to prepare backgrounds for observation operators.
 
