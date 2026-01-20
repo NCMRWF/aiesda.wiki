@@ -3,7 +3,7 @@ AIESDA (Artificial Intelligence based Earth System Data Assimilation) is a next-
 
 The goal of this project is to provide a seamless, decoupled bridge between cutting-edge AI forecast outputs and rigorous DA engines like JEDI.
 
-### # **Documentation Navigation**
+### **Documentation Navigation**
 
 [🗺 Architecture](https://github.com/NCMRWF/aiesda/wiki/Architecture)
 
