@@ -4,7 +4,6 @@
 
 AIESDA acts as a central hub, ensuring that data from any source is authenticated and standardized before it reaches the data assimilation cycle.
 
-aidadic.py: The "Source of Truth" for all mappings and grid definitions.
 
 aidaconf.py: The orchestration layer and workflow manager.
 
