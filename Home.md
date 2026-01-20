@@ -7,4 +7,31 @@ The goal of this project is to provide a seamless, decoupled bridge between cutt
 
 [🗺 Architecture](https://github.com/NCMRWF/aiesda/wiki/Architecture)
 
+## 🛠 Installation
+```bash
+git clone [https://github.com/NCMRWF/aiesda.git](https://github.com/NCMRWF/aiesda.git)
+cd aiesda
+pip install -r requirements.txt
+```
+
+
+
+## 🚦 ***Quick Start***
+```Python
+
+import xarray
+from aidaconf import ModelPassport
+
+# Load a raw forecast file
+ds = xarray.open_dataset("pangu_forecast.nc")
+
+# Identify and Verify via Passport
+interface = ModelPassport.identify(ds)
+
+# Standardize for JEDI
+standard_ds = interface.prepare_state(ds)
+
+---
+```
+
 [🛠 Contribution Guide](https://github.com/NCMRWF/aiesda/wiki/Contribution-Guide)
