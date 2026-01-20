@@ -7,14 +7,6 @@ The goal of this project is to provide a seamless, decoupled bridge between cutt
 
 [1. Core Architecture](https://github.com/NCMRWF/aiesda/wiki/Architecture)
 
-[2. The Model Passport System](https://github.com/NCMRWF/aiesda/wiki/Model-Passport)
-
-[3. Model Registry & Mappings](https://github.com/NCMRWF/aiesda/wiki/Model-Registry)
-
-[4. JEDI Interface for Data Assimilation Engine](https://github.com/NCMRWF/aiesda/wiki/JEDI-Bridge)
-
-🏗 System Overview Diagram
-AIESDA acts as a central hub, ensuring that data from any source is authenticated and standardized before it reaches the data assimilation cycle.
 
 🛠 Contribution Guide
 We welcome contributions to the library!
