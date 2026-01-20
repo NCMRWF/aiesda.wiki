@@ -5,13 +5,13 @@
 ---
 
 
-### 🏗 System Overview
+## 🏗 System Overview
 
 AIESDA acts as a central hub, ensuring that data from any source is authenticated and standardized before it reaches the data assimilation cycle.
 
 Understand the decoupled design of AIESDA.
 
-[1. The Model Passport System](https://github.com/NCMRWF/aiesda/wiki/Model-Passport)
+### [1. The Model Passport System](https://github.com/NCMRWF/aiesda/wiki/Model-Passport)
 
 The gatekeeper of the framework. Before any file is processed, it must present its "credentials." The Passport verifies:
 
@@ -21,19 +21,19 @@ Biometrics: Do the vertical pressure levels match the model's known fingerprint?
 
 Integrity: Is the resolution correct and is the data free of NaN values?
 
-[2. Dynamical Model Interface](https://github.com/NCMRWF/aiesda/wiki/Dynamical-Model-Interface)
+### [2. Dynamical Model Interface](https://github.com/NCMRWF/aiesda/wiki/Dynamical-Model-Interface)
 
 Located in dynlib.py, these interfaces handle the specific quirks of NWP systems like Bharat and Mithuna. They manage high-resolution grids and coupled ocean-atmosphere variable requirements.
 
-[3. Artificial Intelligence Interface](https://github.com/NCMRWF/aiesda/wiki/Artificial-Intelligence-Interface)
+### [3. Artificial Intelligence Interface](https://github.com/NCMRWF/aiesda/wiki/Artificial-Intelligence-Interface)
 
 Located in ailib.py, these bridges handle the output of foundation models. Since AI models often use different naming conventions (e.g., 2t vs air_temperature), these interfaces use the Registry to perform automated renaming and level standardization.
 
-[4. Data Assimilation Engine](https://github.com/NCMRWF/aiesda/wiki/Data-assimilation-Engine)
+### [4. Data Assimilation Engine](https://github.com/NCMRWF/aiesda/wiki/Data-assimilation-Engine)
 
 The dalib.py module contains the JEDI Model Bridge. It translates standardized AI/NWP states into GeoVaLs and IODA formats, allowing the data to be ingested by the JEDI/UFO observation operators.
 
-[5. Scientific Toolbox](https://github.com/NCMRWF/aiesda/wiki/Scientific-Toolbox)
+### [5. Scientific Toolbox](https://github.com/NCMRWF/aiesda/wiki/Scientific-Toolbox)
 
 The scilib.py module provides the evaluation layer. Once assimilation is complete, this toolbox is used to calculate bias, RMSE, and anomaly correlation coefficients to verify the "value-add" of the AI background.
 
