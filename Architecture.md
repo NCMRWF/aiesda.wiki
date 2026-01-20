@@ -4,7 +4,7 @@
 | :--- | :---: | ---: |
 ---
 
-<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/982aeee8-dad3-4cc0-b104-1e30b7feaee5" />
+<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/a483fa35-d321-4588-841d-669d25213a94" />
 
 
 ## 🏗 System Overview
