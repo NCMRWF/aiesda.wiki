@@ -6,7 +6,8 @@
 
 
 Welcome to the AIESDA Wiki
-AIESDA (Artificial Intelligence based Earth System Data Assimilation) is a next-generation framework designed to integrate AI Foundation Models into traditional Numerical Weather Prediction (NWP) and Data Assimilation (DA) workflows.
+AIESDA (Artificial Intelligence based Earth System Data Assimilation) is a next-generation framework designed to integrate AI Foundation Models into traditional Numerical Weather Prediction (NWP) and Data Assimilation (DA) workflows. ***AIESDA*** is a robust framework designed for **Data Assimilation engine** based on JEDI to bridge seamlessly with **Dynamical Forecast Systems** (Bharat, Mithuna) as well as **AI Foundation Models** (GraphCast, Pangu-Weather, etc.).
+
 
 The goal of this project is to provide a seamless, decoupled bridge between cutting-edge AI forecast outputs and rigorous DA engines like JEDI.
 
