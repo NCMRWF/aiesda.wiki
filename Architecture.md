@@ -9,7 +9,7 @@
 
 AIESDA acts as a central hub, ensuring that data from any source is authenticated and standardized before it reaches the data assimilation cycle.
 
-Understand the decoupled design of AIESDA.
+Understand the decoupled design of AIESDA, which consist of five major components as listed below.
 
 ### [1. The Model Passport ](https://github.com/NCMRWF/aiesda/wiki/Model-Passport)
 
