@@ -4,20 +4,17 @@
 
 AIESDA acts as a central hub, ensuring that data from any source is authenticated and standardized before it reaches the data assimilation cycle.
 
-
-aidaconf.py: The orchestration layer and workflow manager.
-
-
-
 Understand the decoupled design of AIESDA.
 
 [1. The Model Passport System](https://github.com/NCMRWF/aiesda/wiki/Model-Passport)
 
+[2. Dynamical Model Interface](https://github.com/NCMRWF/aiesda/wiki/Dynamical-Model-Interface)
 
+[3. Artificial Intelligence Interface](https://github.com/NCMRWF/aiesda/wiki/Artificial-Intelligence-Interface)
 
-[2. JEDI Interface for Data Assimilation Engine](https://github.com/NCMRWF/aiesda/wiki/JEDI-Bridge)
+[4. Data Assimilation Engine](https://github.com/NCMRWF/aiesda/wiki/Data-ssimilation-Engine)
 
-[3. Scientific Toolbox](https://github.com/NCMRWF/aiesda/wiki/Scientific-Toolbox)
+[5. Scientific Toolbox](https://github.com/NCMRWF/aiesda/wiki/Scientific-Toolbox)
 
 [Next](https://github.com/NCMRWF/aiesda/wiki/Model-Passport)
 
