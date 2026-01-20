@@ -45,6 +45,16 @@ To extend AIESDA to support a new model, you only need to update the `MODEL_REGI
 }
 ```
 
+---
+[⬅️ **Back**](https://github.com/NCMRWF/aiesda/wiki/Model-Passport) | [🏠 **Home**](https://github.com/NCMRWF/aiesda/wiki/Home) | [**Next** ➡️](https://github.com/NCMRWF/aiesda/wiki/Dynamical-Model-Interface)
+
+
+
+---
+| [⬅️ Back](https://github.com/NCMRWF/aiesda/wiki/Model-Passport) | [🏠 Home](https://github.com/NCMRWF/aiesda/wiki/Home) | [Next ➡️](https://github.com/NCMRWF/aiesda/wiki/Dynamical-Model-Interface) |
+| :--- | :---: | ---: |
+
+
 Technical details for supported models and how to add new ones.
 
 Dynamical Systems: Bharat and Mithuna.
