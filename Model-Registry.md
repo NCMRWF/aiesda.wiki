@@ -43,7 +43,7 @@ To extend AIESDA to support a new model, you only need to update the `MODEL_REGI
         "northward_wind": "v"
     }
 }
-
+```
 
 Technical details for supported models and how to add new ones.
 
