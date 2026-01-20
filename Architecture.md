@@ -12,7 +12,7 @@ Understand the decoupled design of AIESDA.
 
 [3. Artificial Intelligence Interface](https://github.com/NCMRWF/aiesda/wiki/Artificial-Intelligence-Interface)
 
-[4. Data Assimilation Engine](https://github.com/NCMRWF/aiesda/wiki/Data-ssimilation-Engine)
+[4. Data Assimilation Engine](https://github.com/NCMRWF/aiesda/wiki/Data-assimilation-Engine)
 
 [5. Scientific Toolbox](https://github.com/NCMRWF/aiesda/wiki/Scientific-Toolbox)
 
