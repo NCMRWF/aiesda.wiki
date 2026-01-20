@@ -6,6 +6,9 @@ AI Models: GraphCast, Pangu-Weather, FourCastNet, and Prithvi.
 
 Radiation Models: CRTM and RTTOV.
 
+aidadic.py: The "Source of Truth" for all mappings and grid definitions.
+
+
 [Back](https://github.com/NCMRWF/aiesda/wiki/Architecture)
 
 [Home](https://github.com/NCMRWF/aiesda/wiki/Home)
