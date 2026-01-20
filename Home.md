@@ -7,14 +7,4 @@ The goal of this project is to provide a seamless, decoupled bridge between cutt
 
 [Architecture](https://github.com/NCMRWF/aiesda/wiki/Architecture)
 
-
-🛠 Contribution Guide
-We welcome contributions to the library!
-
-Fork the repository.
-
-Create a Feature Branch.
-
-Ensure all new models are registered in aidadic.py with a full Multi-Factor Passport.
-
-Submit a Pull Request.
+[Contribution Guide](https://github.com/NCMRWF/aiesda/wiki/Contribution-Guide)
