@@ -5,18 +5,11 @@ The goal of this project is to provide a seamless, decoupled bridge between cutt
 
 🗺 Documentation Navigation
 
-[1. Core Architecture](https://www.google.com/search?q=https://github.com/NCMRWF/aiesda/wiki/Architecture)
+[1. Core Architecture](https://github.com/NCMRWF/aiesda/wiki/Architecture)
 
-[2. The Model Passport System](https://www.google.com/search?q=https://github.com/NCMRWF/aiesda/wiki/Model-Passport)
+[2. The Model Passport System](https://github.com/NCMRWF/aiesda/wiki/Model-Passport)
 
-[3. Model Registry & Mappings](https://www.google.com/search?q=https://github.com/NCMRWF/aiesda/wiki/Model-Registry)
-Technical details for supported models and how to add new ones.
-
-Dynamical Systems: Bharat and Mithuna.
-
-AI Models: GraphCast, Pangu-Weather, FourCastNet, and Prithvi.
-
-Radiation Models: CRTM and RTTOV.
+[3. Model Registry & Mappings](https://github.com/NCMRWF/aiesda/wiki/Model-Registry)
 
 [4. JEDI & UFO Integration](https://www.google.com/search?q=https://github.com/NCMRWF/aiesda/wiki/JEDI-Bridge)
 How to use dalib.py to prepare backgrounds for observation operators.
