@@ -25,7 +25,7 @@ Integrity: Is the resolution correct and is the data free of NaN values?
 
 ### [2. Dynamical Model Interface](https://github.com/NCMRWF/aiesda/wiki/Dynamical-Model-Interface)
 
-Located in dynlib.py, these interfaces handle the specific quirks of NWP systems like Bharat and Mithuna. They manage the variants of ocean-atmosphere coupled model families using the concept of class and inheritance.
+Located in dynlib.py, these interfaces handle the specific quirks of NWP systems like Bharat and Mithuna. They manage settings for the complexity domain and resolution variants of ocean-atmosphere coupled model families using the concept of class and inheritance.
 
 ### [3. Artificial Intelligence Interface](https://github.com/NCMRWF/aiesda/wiki/Artificial-Intelligence-Interface)
 
