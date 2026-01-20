@@ -9,5 +9,5 @@ Strict Integrity: Validating horizontal resolution and checking for NaN values.
 [1. Model Registry & Mappings](https://github.com/NCMRWF/aiesda/wiki/Model-Registry)
 
 [Back](https://github.com/NCMRWF/aiesda/wiki/Architecture)
-\t
+
 [Home](https://github.com/NCMRWF/aiesda/wiki/Home)
