@@ -1,3 +1,5 @@
+aidaconf.py: The orchestration layer and workflow manager.
+
 Learn about our Zero-Trust data verification system.
 
 Identity Verification: Using global metadata attributes.
@@ -6,7 +8,7 @@ Biometric Fingerprinting: Matching vertical levels with numpy.allclose.
 
 Strict Integrity: Validating horizontal resolution and checking for NaN values.
 
-aidaconf.py: The orchestration layer and workflow manager.
+
 
 [Model Registry & Mappings](https://github.com/NCMRWF/aiesda/wiki/Model-Registry)
 
