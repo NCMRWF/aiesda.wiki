@@ -7,4 +7,4 @@ The goal of this project is to provide a seamless, decoupled bridge between cutt
 
 [Architecture](https://github.com/NCMRWF/aiesda/wiki/Architecture)
 
-[Contribution Guide](https://github.com/NCMRWF/aiesda/wiki/Contribution-Guide)
+[🛠 Contribution Guide](https://github.com/NCMRWF/aiesda/wiki/Contribution-Guide)
