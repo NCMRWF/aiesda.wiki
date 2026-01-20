@@ -5,7 +5,7 @@ The goal of this project is to provide a seamless, decoupled bridge between cutt
 
 🗺 Documentation Navigation
 
-[1. Core Architecture](https://github.com/NCMRWF/aiesda/wiki/Architecture)
+[Architecture](https://github.com/NCMRWF/aiesda/wiki/Architecture)
 
 
 🛠 Contribution Guide
