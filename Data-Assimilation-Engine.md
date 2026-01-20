@@ -1,6 +1,6 @@
 # JEDI Interface
 
-How to use dalib.py to prepare backgrounds for observation operators.
+How to use [dalib.py](https://github.com/NCMRWF/aiesda/blob/main/pylib/dalib.py) to prepare backgrounds for observation operators.
 
 Generating GeoVaLs from AI outputs.
 
