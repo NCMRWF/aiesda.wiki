@@ -1,3 +1,9 @@
+
+---
+| [⬅️ Back](https://github.com/NCMRWF/aiesda/wiki/Artificial-Intelligence-Interface) | [🏠 Home](https://github.com/NCMRWF/aiesda/wiki/Home) | [Next ➡️](https://github.com/NCMRWF/aiesda/wiki/Scientific-Toolbox) |
+| :--- | :---: | ---: |
+---
+
 # JEDI Interface
 
 How to use [dalib.py](https://github.com/NCMRWF/aiesda/blob/main/pylib/dalib.py) to prepare backgrounds for observation operators.
