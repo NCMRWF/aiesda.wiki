@@ -15,8 +15,10 @@ Variable renaming and coordinate standardization.
 ### OOPS
 
 
-[Next](https://github.com/NCMRWF/aiesda/wiki/Scientific-Toolbox)
 
-[Back](https://github.com/NCMRWF/aiesda/wiki/Artificial-Intelligence-Interface)
 
-[Home](https://github.com/NCMRWF/aiesda/wiki/Home)
+
+---
+| [⬅️ Back](https://github.com/NCMRWF/aiesda/wiki/Artificial-Intelligence-Interface) | [🏠 Home](https://github.com/NCMRWF/aiesda/wiki/Home) | [Next ➡️](https://github.com/NCMRWF/aiesda/wiki/Scientific-Toolbox) |
+| :--- | :---: | ---: |
+---
