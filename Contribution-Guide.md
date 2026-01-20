@@ -1,4 +1,8 @@
 
+---
+| [⬅️ Back](https://github.com/NCMRWF/aiesda/wiki/Scientific-Toolbox) | [🏠 Home](https://github.com/NCMRWF/aiesda/wiki/Home) | [Next ➡️](https://github.com/NCMRWF/aiesda/wiki/Home) |
+| :--- | :---: | ---: |
+---
 
 We welcome contributions to the library!
 
