@@ -8,6 +8,7 @@ Radiation Models: CRTM and RTTOV.
 
 aidadic.py: The "Source of Truth" for all mappings and grid definitions.
 
+[Next](https://github.com/NCMRWF/aiesda/wiki/Dynamical-Model-Interface)
 
 [Back](https://github.com/NCMRWF/aiesda/wiki/Architecture)
 
