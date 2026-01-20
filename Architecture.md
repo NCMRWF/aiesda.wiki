@@ -11,9 +11,11 @@ AIESDA acts as a central hub, ensuring that data from any source is authenticate
 
 Understand the decoupled design of AIESDA.
 
-### [1. The Model Passport System](https://github.com/NCMRWF/aiesda/wiki/Model-Passport)
+### [1. The Model Passport ](https://github.com/NCMRWF/aiesda/wiki/Model-Passport)
 
-The gatekeeper of the framework. Before any file is processed, it must present its "credentials." The Passport verifies:
+The gatekeeper of the framework, verify the fingerprint and footprint of the model credential. Before any file is processed, it must present its "credentials." 
+
+The Passport verifies:
 
 Identity: Is this file recognized by aidadic.py?
 
