@@ -1,4 +1,4 @@
-# (JEDI Interface)
+# JEDI Interface
 
 How to use dalib.py to prepare backgrounds for observation operators.
 
