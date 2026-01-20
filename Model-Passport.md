@@ -1,3 +1,10 @@
+
+---
+| [⬅️ Back](https://github.com/NCMRWF/aiesda/wiki/Architecture) | [🏠 Home](https://github.com/NCMRWF/aiesda/wiki/Home) | [Next ➡️](https://github.com/NCMRWF/aiesda/wiki/Model-Registry) |
+| :--- | :---: | ---: |
+---
+
+
 ## 🛂 The Model Passport System
 
 The Model Passport is the primary entry point for all data in the AIESDA framework. It implements a Zero-Trust verification pipeline, ensuring that every dataset is identified and validated before any computation—such as interpolation or data assimilation—begins. This prevents common failure points in JEDI/UFO cycles caused by inconsistent grids or corrupt values.
