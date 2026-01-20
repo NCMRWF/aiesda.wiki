@@ -32,6 +32,9 @@ The dalib.py module contains the JEDI Model Bridge. It translates standardized A
 
 The scilib.py module provides the evaluation layer. Once assimilation is complete, this toolbox is used to calculate bias, RMSE, and anomaly correlation coefficients to verify the "value-add" of the AI background.
 
-[Next](https://github.com/NCMRWF/aiesda/wiki/Model-Passport)
 
-[Home](https://github.com/NCMRWF/aiesda/wiki/Home)
+
+---
+| [⬅️ Back](https://github.com/NCMRWF/aiesda/wiki/Home) | [🏠 Home](https://github.com/NCMRWF/aiesda/wiki/Home) | [Next ➡️](https://github.com/NCMRWF/aiesda/wiki/Model-Passport) |
+| :--- | :---: | ---: |
+---
