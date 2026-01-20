@@ -1,3 +1,10 @@
+
+---
+| [⬅️ Back](https://github.com/NCMRWF/aiesda/wiki/Model-Passport) | [🏠 Home](https://github.com/NCMRWF/aiesda/wiki/Home) | [Next ➡️](https://github.com/NCMRWF/aiesda/wiki/Dynamical-Model-Interface) |
+| :--- | :---: | ---: |
+---
+
+
 # 📋 Model Registry & Mappings
 
 The `aidadic.py` file serves as the **Source of Truth** for the AIESDA framework. It centralizes all technical specifications, allowing the `ModelPassport` to validate incoming data and the `JEDIModelBridge` to standardize variables for assimilation.
