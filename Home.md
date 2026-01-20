@@ -11,12 +11,7 @@ The goal of this project is to provide a seamless, decoupled bridge between cutt
 
 [3. Model Registry & Mappings](https://github.com/NCMRWF/aiesda/wiki/Model-Registry)
 
-[4. JEDI & UFO Integration](https://www.google.com/search?q=https://github.com/NCMRWF/aiesda/wiki/JEDI-Bridge)
-How to use dalib.py to prepare backgrounds for observation operators.
-
-Generating GeoVaLs from AI outputs.
-
-Variable renaming and coordinate standardization.
+[4. JEDI & UFO Integration](https://github.com/NCMRWF/aiesda/wiki/JEDI-Bridge)
 
 🏗 System Overview Diagram
 AIESDA acts as a central hub, ensuring that data from any source is authenticated and standardized before it reaches the data assimilation cycle.
