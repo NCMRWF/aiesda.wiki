@@ -8,7 +8,7 @@ The **Artificial Intelligence based Earth System Data Assimilation (AIESDA)** pr
 
 | Phase | Milestone | Background Source | DA Component | Key Technology |
 | :--- | :--- | :--- | :--- | :--- |
-| **Level 0** | Physics Baseline | Dynamical Model (GFS/MPAS) | Conventional JEDI | `pysaber`, `pyioda` |
+| **Level 0** | Physics Baseline | Dynamical Model (Mithuna/BharatFS) | Conventional JEDI | `pysaber`, `pyioda` |
 | **Level 1** | AI Forecast Integration | **AI Model Forecast** | Conventional JEDI | `anemoi-inference` |
 | **Level 2** | Native AI-DA | AI Model Background | **AI-Specific DA** | `anemoi-graphs`, `torch` |
 | **Level 3** | Hybrid Earth System | Dynamical Hybrid | **AI-Based DA** | `ailib.py` + `Anemoi` |
