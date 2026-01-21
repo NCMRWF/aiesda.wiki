@@ -46,9 +46,9 @@ standard_ds = interface.prepare_state(ds)
 
 ---
 ```
-### **Documentation Navigation**
+### 🗺 **Documentation Navigation**
 
-[🗺 Architecture](https://github.com/NCMRWF/aiesda/wiki/Architecture)
+[🏗️ Architecture](https://github.com/NCMRWF/aiesda/wiki/Architecture)
 
 [🪜 Development Roadmap](https://github.com/NCMRWF/aiesda/wiki/Development-Roadmap)
 
