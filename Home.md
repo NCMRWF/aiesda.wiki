@@ -24,6 +24,8 @@ AIESDA (Artificial Intelligence based Earth System Data Assimilation) is a next-
 
 [🗺 Architecture](https://github.com/NCMRWF/aiesda/wiki/Architecture)
 
+[🪜 Development Roadmap](https://github.com/NCMRWF/aiesda/wiki/Development-Roadmap)
+
 ## 🛠 Installation
 ```bash
 git clone https://github.com/NCMRWF/aiesda.git
