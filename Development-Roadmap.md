@@ -1,3 +1,10 @@
+
+---
+| [⬅️ Back](https://github.com/NCMRWF/aiesda/wiki/Architecture) | [🏠 Home](https://github.com/NCMRWF/aiesda/wiki/Home) | [Next ➡️](https://github.com/NCMRWF/aiesda/wiki/Model-Passport) |
+| :--- | :---: | ---: |
+---
+
+
 # 🗺️ AIESDA Project Roadmap
 
 The **Artificial Intelligence based Earth System Data Assimilation (AIESDA)** project follows a tiered evolution strategy to integrate AI into NCMRWF's core forecasting systems.
@@ -40,3 +47,10 @@ graph TD
     end
 
     style L3 fill:#eef6ff,stroke:#0056b3,stroke-width:2px
+
+
+
+---
+| [⬅️ Back](https://github.com/NCMRWF/aiesda/wiki/Architecture) | [🏠 Home](https://github.com/NCMRWF/aiesda/wiki/Home) | [Next ➡️](https://github.com/NCMRWF/aiesda/wiki/Model-Passport) |
+| :--- | :---: | ---: |
+---
