@@ -4,7 +4,7 @@
 | :--- | :---: | ---: |
 ---
 
-# AIESDA: Artificial Intelligence based Earth System Data Assimilation
+# Artificial Intelligence based Earth System Data Assimilation (AIESDA)
 
 Welcome to the AIESDA Wiki
 
