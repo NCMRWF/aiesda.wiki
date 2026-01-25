@@ -9,6 +9,30 @@
 <img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/a483fa35-d321-4588-841d-669d25213a94" />
 
 
+### Directory Structure inside the container path
+```
+/ (Root)
+├── app/
+│   ├── work/               <-- MOUNTED from $(pwd) on Host
+│   │   ├── your_script.py
+│   │   └── data_files/
+│   └── lib/                <-- MOUNTED from ${BUILD_DIR}/lib on Host
+│       └── aiesda/         <-- Your Python Package Root
+│           ├── __init__.py
+│           ├── VERSION
+│           ├── requirements.txt
+│           ├── pylib/      <-- Added to PYTHONPATH
+│           ├── pydic/      <-- Added to PYTHONPATH
+│           ├── nml/
+│           └── yaml/
+├── usr/
+│   └── local/
+│       └── [JEDI STACK]/   <-- Pre-installed in the Base Image
+│           └── ufo/        <-- The UFO C++/Python bindings
+└── etc/
+    └── bash.bashrc         <-- Contains the JEDI path exports
+```
+
 ## 🏗 System Overview
 
 AIESDA acts as a central hub, ensuring that data from any source is authenticated and standardized before it reaches the data assimilation cycle.
