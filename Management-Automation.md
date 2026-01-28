@@ -66,3 +66,9 @@ To synchronize your local environment with the latest remote changes:
 ```bash
 make update SITE=arunika
 ```
+
+
+---
+| [⬅️ Back](https://github.com/NCMRWF/aiesda/wiki/Architecture) | [🏠 Home](https://github.com/NCMRWF/aiesda/wiki/Home) | [Next ➡️](https://github.com/NCMRWF/aiesda/wiki/Management-Automation) |
+| :--- | :---: | ---: |
+---
