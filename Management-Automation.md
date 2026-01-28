@@ -1,3 +1,8 @@
+---
+| [⬅️ Back](https://github.com/NCMRWF/aiesda/wiki/Architecture) | [🏠 Home](https://github.com/NCMRWF/aiesda/wiki/Home) | [Next ➡️](https://github.com/NCMRWF/aiesda/wiki/Management-Automation) |
+| :--- | :---: | ---: |
+---
+
 ## 🛠 Management & Automation (Makefile)
 
 The project utilizes a centralized `Makefile` to handle the development lifecycle. This ensures that the source area remains clean and that builds are site-aware (HPC vs. Local).
