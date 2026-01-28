@@ -1,6 +1,6 @@
 
 ---
-| [⬅️ Back](https://github.com/NCMRWF/aiesda/wiki/Architecture) | [🏠 Home](https://github.com/NCMRWF/aiesda/wiki/Home) | [Next ➡️](https://github.com/NCMRWF/aiesda/wiki/Model-Passport) |
+| [⬅️ Back](https://github.com/NCMRWF/aiesda/wiki/Management-Automation) | [🏠 Home](https://github.com/NCMRWF/aiesda/wiki/Home) | [Next ➡️](https://github.com/NCMRWF/aiesda/wiki/Model-Passport) |
 | :--- | :---: | ---: |
 ---
 
@@ -51,6 +51,6 @@ graph TD
 
 
 ---
-| [⬅️ Back](https://github.com/NCMRWF/aiesda/wiki/Architecture) | [🏠 Home](https://github.com/NCMRWF/aiesda/wiki/Home) | [Next ➡️](https://github.com/NCMRWF/aiesda/wiki/Model-Passport) |
+| [⬅️ Back](https://github.com/NCMRWF/aiesda/wiki/Management-Automation) | [🏠 Home](https://github.com/NCMRWF/aiesda/wiki/Home) | [Next ➡️](https://github.com/NCMRWF/aiesda/wiki/Model-Passport) |
 | :--- | :---: | ---: |
 ---
