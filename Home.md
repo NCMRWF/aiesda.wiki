@@ -33,24 +33,6 @@ cd aiesda
 ```
 
 
-
-## 🚦 ***Quick Start***
-```Python
-
-import xarray
-from aidaconf import ModelPassport
-
-# Load a raw forecast file
-ds = xarray.open_dataset("pangu_forecast.nc")
-
-# Identify and Verify via Passport
-interface = ModelPassport.identify(ds)
-
-# Standardize for JEDI
-standard_ds = interface.prepare_state(ds)
-
----
-```
 ## 🗺 **Documentation Navigation**
 
 [🏠 Home](https://github.com/NCMRWF/aiesda/wiki/Home)
